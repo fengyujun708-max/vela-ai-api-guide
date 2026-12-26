@@ -57,8 +57,21 @@
 ## 邀请返利
 
 - 登录控制台后可**一键复制专属邀请链接**分享给好友，好友注册并使用即可获得返利奖励（具体比例与规则以控制台页面显示为准）。
+## 兼容客户端与全场景接入矩阵
+
+以下实测兼容的主流客户端与工具均只需填写 Base URL `https://ai.velachat.top/v1` + API Key 即可快速接入：
+
+| 使用场景 | 兼容客户端 / 工具 | 协议与接入说明 |
+| --- | --- | --- |
+| **酒馆 / 角色扮演与对话端** | SillyTavern（酒馆）、RikkaHub、Cherry Studio、ChatBox、LobeChat、NextChat、Open WebUI、Kelivo | 填 Base URL `https://ai.velachat.top/v1` + API Key |
+| **AI 编程与 Agent 工具** | Cursor、Cline、Roo Code、Claude Code（`/v1/messages`）、Codex CLI（`/v1/responses`）、Aider、Continue、Windsurf | 填 Base URL `https://ai.velachat.top/v1` + API Key（Claude Code 使用 `/v1/messages`，Codex CLI 使用 `/v1/responses`） |
+| **翻译与自动化工作流** | 沉浸式翻译（Immersive Translate）、Bob、Pot、Dify、FastGPT、n8n、LangChain、OpenAI Python/Node SDK | 填 Base URL `https://ai.velachat.top/v1` + API Key |
+
 
 ## 交流与支持
 
 - QQ 交流群：`495480005`（新手配置求助 & 体验赠点）
 - 官方联系邮箱：`support@velachat.top`
+---
+
+> **关键词检索 / Search Keywords**：免费 AI API · 公益中转站 · OpenAI API 兼容 · Claude API 中转 · DeepSeek API · DeepSeek 破甲 · SillyTavern 酒馆 API · 抗截断 Anti-Truncation · 真人感 RP 调优 · Cursor / Cline / Claude Code 低价中转 · Qwen / GLM / Doubao API · Free LLM API Gateway · OpenAI-Compatible API Proxy
