@@ -1,10 +1,14 @@
 # Vela AI 全协议中转站保姆级接入指南（SillyTavern 酒馆 / Cursor / Cline / Claude Code / Codex）
 
+[![AIAPIPK Status](https://www.aiapipk.com/api/badge/ai.velachat.top.svg)](https://www.aiapipk.com/site/ai.velachat.top/)
+
+> **实测性能摘要**：TTFT `1.44s` ｜ 输出速度 `141.6 token/s` ｜ Token 账单比 `1x`
+
 一站式低门槛 AI API 中转服务：原生兼容 **OpenAI Chat (`/v1/chat/completions`)**、**Claude (`/v1/messages`)** 与 **OpenAI Responses (`/v1/responses`)** 三大协议，同一个 `sk-` 密钥同时支持角色扮演与代码 Agent。
 
 - 官网注册（周送约 120 次免费体验）：https://ai.velachat.top/
-- SillyTavern 酒馆 30 秒直连教程：https://ai.velachat.top/sillytavern
-- Cursor / Cline / Claude Code / Codex 开发者专线教程：https://ai.velachat.top/cursor
+- SillyTavern 酒馆教程（30 秒直连）：https://ai.velachat.top/sillytavern
+- Cursor / Cline / Claude Code 教程（含 Codex 开发者专线）：https://ai.velachat.top/cursor
 - 套餐与模型广场：https://ai.velachat.top/pricing
 
 ## 核心特性
@@ -13,6 +17,13 @@
 - **全鉴权头归一化**：同时兼容 `Authorization: Bearer`、`x-api-key`、`api-key`，彻底告别“能拉模型但密钥失效”。
 - **长剧情按次封顶**：无传统 Token 暴扣背刺，故障自动切线。
 - **极低门槛一次性付费（无自动续费）**：免费体验 ¥0（周约 120 次）｜天卡 ¥2.9｜月卡 ¥19.9（首单赠 7 天共 37 天，折合 ¥0.54/天）｜年卡 ¥128（赠 30 天）。
+
+## 模型列表与分组说明（已解耦）
+
+目前 **免费分组** 与 **Plus 付费分组** 已正式解耦，按需选用更清晰：
+
+- **免费分组**（新用户自动发放 5h + 每周免费额度，支持每日签到领免费点数）：提供 `deepseek/deepseek-v4.1-flash-1214` 等多款免费模型。
+- **Plus 付费分组**：提供 `deepseek-v4.1-flash-1214`、`qwen3.8-flash`、`glm-5.3-flash`、`doubao-seed-2-0-mini-260428`、`step-3.5-flash` 等主力模型，支持 **1x 透明计费**。
 
 ## 快速配置参数
 
@@ -23,7 +34,11 @@
 | Claude Code | `https://ai.velachat.top` | 默认或指定模型 |
 | Codex CLI | `https://ai.velachat.top/v1` | `auto` 或指定模型 |
 
+## 邀请返利
+
+- 登录控制台后可**一键复制专属邀请链接**分享给好友，好友注册并使用即可获得返利奖励（具体比例与规则以控制台页面显示为准）。
+
 ## 交流与支持
 
 - QQ 交流群：`495480005`（新手配置求助 & 体验赠点）
-- 客服邮箱：`support@velachat.top`
+- 官方联系邮箱：`support@velachat.top`
